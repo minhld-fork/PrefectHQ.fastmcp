@@ -1,6 +1,6 @@
 {
  "schema": "fastmcp-pbt-coverage/1",
- "generated_at": "2026-12-08T23:39:20+00:00",
+ "generated_at": "2026-12-10T03:21:58+00:00",
  "source_commit": "987ce8155b9a7def506b0f2675a14c006117b272",
  "suite": {
   "status": "passed",
